@@ -1,0 +1,86 @@
+{
+ "tunes": {
+  "garden": {
+   "layers": [
+    "calm",
+    "tense",
+    "danger"
+   ],
+   "len": 48.81356009070295,
+   "bpm": 118.0
+  },
+  "clay": {
+   "layers": [
+    "calm",
+    "tense",
+    "danger"
+   ],
+   "len": 58.775510204081634,
+   "bpm": 98.0
+  },
+  "fossil": {
+   "layers": [
+    "calm",
+    "tense",
+    "danger"
+   ],
+   "len": 53.333333333333336,
+   "bpm": 108.0
+  },
+  "amber": {
+   "layers": [
+    "calm",
+    "tense",
+    "danger"
+   ],
+   "len": 68.57142857142857,
+   "bpm": 84.0
+  },
+  "hot": {
+   "layers": [
+    "calm",
+    "tense",
+    "danger"
+   ],
+   "len": 42.985079365079365,
+   "bpm": 134.0
+  },
+  "menu": {
+   "layers": [
+    ""
+   ],
+   "len": 64.0,
+   "bpm": 90.0
+  },
+  "power": {
+   "layers": [
+    ""
+   ],
+   "len": 6.4,
+   "bpm": 150.0
+  },
+  "bonus": {
+   "layers": [
+    ""
+   ],
+   "len": 27.826077097505667,
+   "bpm": 138.0
+  },
+  "victory": {
+   "layers": [
+    ""
+   ],
+   "len": 34.285714285714285,
+   "bpm": 112.0
+  },
+  "scene": {
+   "layers": [
+    ""
+   ],
+   "len": 37.89473922902494,
+   "bpm": 76.0
+  }
+ },
+ "pre": 0.1,
+ "by": "Produced by Jack Orville Rose Jr. The lantern band, made for Amberdeep Beta."
+}

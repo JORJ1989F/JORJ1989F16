@@ -1,0 +1,71 @@
+g1 beads 48 7665
+g2 moles 96 13475
+g3 moles 71 18265
+g4 SLOW
+g4 SLOW
+g4 beads 248 20425
+g5 moles 113 24835
+g6 moles 51 32390
+g7 SLOW
+g7 SLOW
+g7 beads 245 38440
+c1 SLOW
+c1 SLOW
+c1 beads 242 41680
+c2 SLOW
+c2 SLOW
+c2 beads 247 47650
+c3 moles 138 56660
+c4 moles 85 57560
+c5 SLOW
+c5 SLOW
+c5 beads 248 61870
+c6 moles 50 70730
+c7 SLOW
+c7 SLOW
+c7 beads 245 77330
+f1 moles 57 83620
+f2 moles 40 89035
+f3 SLOW
+f3 SLOW
+f3 beads 247 93565
+f4 moles 172 94385
+f5 moles 49 99635
+f6 SLOW
+f6 SLOW
+f6 beads 243 109530
+f7 SLOW
+f7 SLOW
+f7 beads 242 118410
+b1 perfect 24 142250
+a1 SLOW
+a1 SLOW
+a1 beads 244 155460
+a2 moles 100 162315
+a3 moles 79 170130
+a4 moles 82 172630
+a5 moles 173 182735
+a6 moles 71 188415
+a7 moles 156 202555
+b2 perfect 21 228355
+h1 moles 42 235675
+h2 SLOW
+h2 SLOW
+h2 beads 247 241300
+h3 SLOW
+h3 SLOW
+h3 beads 247 245205
+h4 moles 37 249425
+h5 SLOW
+h5 SLOW
+h5 beads 244 258550
+h6 SLOW
+h6 SLOW
+h6 beads 246 270620
+h7 SLOW
+h7 SLOW
+h7 beads 242 280590
+b3 perfect 27 308295
+lap time 70 329160
+{"mode":"play","run":[0,1,329160],"stars":35,"geo":{"geometries":245,"textures":19},"ms":103010.1000000001}
+ERRORS 0 []
