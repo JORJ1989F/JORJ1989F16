@@ -395,7 +395,7 @@ function nz(dur,vol,f0,f1,delay,q){if(!AC)return;const t=AC.currentTime+(delay||
 function arp(notes,step,ty,vol,len){notes.forEach((f,i)=>tone(ty||'triangle',f,f,len||.25,vol||.1,i*step));}
 // controller vibration: [strong motor, light motor, milliseconds] for each sound that should be felt (works with the sound muted too)
 const BUZZ={hurt:[.9,.6,260],hit:[.6,.5,150],stomp:[.5,.4,120],pound:[.8,.5,200],dash:[.12,.35,90],jump:[0,.12,40],land:[.12,.1,60],alert:[.2,.5,140],bell:[.35,.3,260],boss:[1,.8,700],toss:[0,.2,50],moth:[0,.4,160],lever:[.35,.3,120],door:[.3,.2,160],ability:[.3,.6,400],check:[.1,.3,180],mend:[.05,.25,200],win:[.4,.6,500]};
-function buzz(type){const b=BUZZ[type];if(!OPT.rumble||!b||!window.padRumble||!['play','story'].includes(game.state)&&type!=='win')return;
+function buzz(type){window.Rumble&&Rumble.last==='touch'&&Rumble.sfx(type);const b=BUZZ[type];if(!OPT.rumble||!b||!window.padRumble||!['play','story'].includes(game.state)&&type!=='win')return;
  const now=performance.now();if(now<buzz.until&&b[0]+b[1]<buzz.power)return;buzz.until=now+b[2];buzz.power=b[0]+b[1];window.padRumble(b[0],b[1],b[2]);} // a light tap never cuts off a heavy one
 buzz.until=0;buzz.power=0;
 function sfx(type){buzz(type);if(!AC||OPT.mute)return;

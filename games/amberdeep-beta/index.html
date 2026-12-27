@@ -30,8 +30,8 @@
   var set = ls('settings') || {}, crashed = !!ls('booting');
   // what this device can do
   var gl = null, r = '', big = 4096; try { gl = document.createElement('canvas').getContext('webgl2'); if (gl) { var e = gl.getExtension('WEBGL_debug_renderer_info'); r = e ? gl.getParameter(e.UNMASKED_RENDERER_WEBGL) : ''; big = gl.getParameter(gl.MAX_TEXTURE_SIZE); } } catch (x) { }
-  var px = innerWidth * innerHeight * Math.pow(devicePixelRatio || 1, 2), phone = matchMedia('(pointer:coarse)').matches, rec = 1;
-  if (phone || /SwiftShader|llvmpipe|Intel.*(HD|UHD)|Mali|Adreno/i.test(r)) rec = 0; else if (/RTX|RX (6[6-9]|7|9)|Arc|M[1-9] (Pro|Max|Ultra)|M[3-9]/i.test(r)) rec = px > 5e6 ? 3 : px > 2.3e6 ? 2 : 1;
+  var px = innerWidth * innerHeight * Math.pow(devicePixelRatio || 1, 2), phone = matchMedia('(pointer:coarse)').matches, rec = 0;
+  if (phone || /SwiftShader|llvmpipe|Intel.*(HD|UHD)|Mali|Adreno/i.test(r)) rec = 0; else if (0 && /RTX|RX (6[6-9]|7|9)|Arc|M[1-9] (Pro|Max|Ultra)|M[3-9]/i.test(r)) rec = px > 5e6 ? 3 : px > 2.3e6 ? 2 : 1;
   if (crashed) rec = 0;
   var p = document.getElementById('pick');
   if (!gl) { p.hidden = false; p.innerHTML = '<h1>AMBER<span>DEEP</span><b>BETA</b></h1><p class="pnote">This browser could not start 3D graphics (WebGL 2), so the game cannot run here. Update the browser or the graphics driver, or try another browser.</p>'; return; }
